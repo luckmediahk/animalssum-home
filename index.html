@@ -2,262 +2,243 @@
 <html lang="zh-Hant" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>動物之心 Animals Sum｜推動香港成為動物共享城市</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>動物之心 Animals Sum｜人寵共融 · 暖心動物媒體與寵物活動機構</title>
+  <meta name="description" content="動物之心 Animals Sum 致力推動 #人寵共融 #人寵出行，暖心動物媒體與寵物活動機構。" />
+  <link rel="icon" type="image/png" href="logo.png" />
+
+  <!-- Google Fonts: Noto Sans TC & Noto Serif TC -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700;900&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
   <script>
     tailwind.config = {
       theme: {
         extend: {
           colors: {
             brand: {
-              DEFAULT: '#54b97c',
-              dark: '#3d9961',
-              deep: '#2b7a4b',
-              light: '#e8f7ee',
-              soft: '#f3fbf6'
-            },
-            warm: {
-              50: '#FFFBEB',
-              100: '#FEF3C7',
-              200: '#FDE68A',
-              dot: '#FCD34D',
-              accent: '#D97706'
+              green: '#54b97c',
+              dark: '#3d9460',
+              light: '#eef9f2',
+              yellow: '#f6c844',
+              cream: '#fffdf7',
+              ink: '#24312a',
             }
           },
           fontFamily: {
+            sans: ['"Noto Sans TC"', 'sans-serif'],
             serif: ['"Noto Serif TC"', 'serif'],
-            sans: ['"Noto Sans TC"', '"Plus Jakarta Sans"', 'sans-serif'],
-            display: ['"Plus Jakarta Sans"', '"Noto Sans TC"', 'sans-serif'],
           }
         }
       }
     }
   </script>
-  <style>
-    .hero-title {
-      font-size: clamp(1.7rem, 5.4vw, 2.75rem);
-      line-height: 1.32;
-    }
-    .section-title {
-      font-size: clamp(1.3rem, 3.8vw, 1.85rem);
-      line-height: 1.35;
-    }
-    .editorial-copy {
-      font-size: clamp(0.95rem, 2.4vw, 1.06rem);
-      line-height: 1.85;
-    }
-  </style>
 </head>
-<body class="bg-white text-slate-800 font-sans antialiased selection:bg-warm-100 selection:text-brand-deep overflow-x-hidden">
+<body class="bg-brand-cream text-brand-ink font-sans antialiased selection:bg-brand-green/20 selection:text-brand-dark">
 
-  <!-- 頂部導覽列：載入你嘅 logo.png -->
-  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-warm-100">
-    <div class="max-w-xl md:max-w-4xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
-      <a href="#" class="flex items-center gap-2.5 min-w-0">
-        <!-- 將你張公司 logo 改名為 logo.png 並放喺同一個資料夾 -->
-        <img
-          src="logo.png"
-          alt="動物之心 Animals Sum"
-          class="h-10 sm:h-11 w-auto object-contain shrink-0"
-        />
-        <div class="leading-tight truncate">
-          <span class="font-serif font-bold text-base sm:text-lg text-slate-900 block truncate">動物之心</span>
-          <span class="font-display text-[11px] font-bold tracking-wider uppercase text-brand block truncate">Animals Sum</span>
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-50 bg-brand-cream/90 backdrop-blur-md border-b border-brand-yellow/40">
+    <div class="max-w-5xl mx-auto px-5 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3 group">
+        <img src="logo.png" alt="動物之心 Animals Sum" class="w-10 h-10 rounded-lg object-cover shadow-sm group-hover:scale-105 transition-transform" />
+        <div class="leading-tight">
+          <span class="font-serif font-bold text-lg tracking-wide text-brand-ink block">動物之心</span>
+          <span class="text-[11px] font-semibold tracking-widest text-brand-green uppercase block">Animals Sum</span>
         </div>
       </a>
 
-      <nav class="flex items-center gap-3 sm:gap-5 shrink-0 text-xs sm:text-sm font-medium text-slate-700">
-        <a href="#about" class="hover:text-brand-dark transition-colors">關於我們</a>
-        <a href="#mission" class="hover:text-brand-dark transition-colors">使命</a>
-        <a href="#contact" class="px-3.5 py-1.5 rounded-full bg-brand hover:bg-brand-dark text-white font-bold transition-colors whitespace-nowrap">
+      <nav class="hidden sm:flex items-center gap-7 text-sm font-medium text-brand-ink/80">
+        <a href="#about" class="hover:text-brand-green transition-colors">關於我們</a>
+        <a href="#mission" class="hover:text-brand-green transition-colors">使命</a>
+        <a href="#community" class="hover:text-brand-green transition-colors">動態</a>
+        <a href="#contact" class="px-4 py-2 rounded-full bg-brand-green text-white font-semibold hover:bg-brand-dark transition-colors shadow-sm">
           聯絡我們
         </a>
       </nav>
+
+      <a href="#contact" class="sm:hidden px-3.5 py-1.5 rounded-full bg-brand-green text-white text-xs font-semibold">
+        聯絡我們
+      </a>
     </div>
   </header>
 
-  <main>
-
-    <!-- 1. 白色主視覺區 -->
-    <section class="relative bg-white pt-10 pb-12 sm:pt-14 sm:pb-16 border-b border-warm-100">
-      <div class="max-w-xl md:max-w-4xl mx-auto px-4 sm:px-6 relative">
-        <span class="hidden sm:block w-14 h-14 rounded-full bg-warm-dot/55 absolute -top-3 right-8 pointer-events-none"></span>
-        <span class="w-6 h-6 rounded-full bg-warm-dot/70 absolute top-24 left-2 sm:left-6 pointer-events-none"></span>
-
-        <div class="max-w-2xl">
-          <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-warm-50 border border-warm-200 text-amber-900 text-xs font-bold mb-5">
-            <span class="w-2.5 h-2.5 rounded-full bg-warm-accent inline-block"></span>
-            <span>新網站籌備中 · 燃亮愛動物之心</span>
+  <!-- Hero Section -->
+  <section class="relative overflow-hidden pt-12 pb-16 sm:pt-20 sm:pb-24">
+    <div class="max-w-5xl mx-auto px-5">
+      <div class="flex flex-col md:flex-row items-center gap-10 md:gap-14">
+        <!-- Left Copy -->
+        <div class="flex-1 text-center md:text-left">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-yellow/25 text-brand-ink text-xs font-semibold tracking-wider mb-6">
+            <span class="w-2 h-2 rounded-full bg-brand-green"></span>
+            #人寵共融 · #人寵出行 · 暖心動物媒體
           </div>
 
-          <h1 class="hero-title font-serif font-black text-slate-900 mb-5">
-            動物之心的使命：<br />
-            <span class="text-brand-dark">推動香港成為動物共享城市</span>
+          <h1 class="font-serif text-3xl sm:text-5xl font-bold leading-tight text-brand-ink mb-5">
+            讓每一次出行與陪伴，<br class="hidden sm:inline" />
+            都成為<span class="text-brand-green">人寵共融</span>的日常
           </h1>
 
-          <p class="editorial-copy text-slate-600 mb-7">
-            我們起初只單純很喜歡汪汪與貓星人，覺得牠們的萌樣特別可愛；慢慢卻發現毛孩在港的處境並不理想，很想做多一點，讓牠們生活好一點。
+          <p class="text-base sm:text-lg text-brand-ink/75 leading-relaxed mb-8 max-w-xl mx-auto md:mx-0">
+            動物之心 Animals Sum 是專注推動人寵共融文化的暖心動物媒體與寵物活動機構。我們透過真實故事、實用資訊與寵物友善體驗，連結每一位愛護動物的你。
           </p>
 
-          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
-            <a href="#mission" class="px-6 py-3 rounded-xl bg-brand hover:bg-brand-dark text-white font-bold text-sm text-center transition-colors">
-              了解我們的使命
+          <div class="flex flex-wrap items-center justify-center md:justify-start gap-3.5">
+            <a href="#contact" class="px-6 py-3 rounded-full bg-brand-green text-white font-semibold text-sm hover:bg-brand-dark transition-all shadow-md shadow-brand-green/20">
+              活動及媒體合作查詢
             </a>
-            <a href="https://game.animalssum.com" target="_blank" rel="noopener" class="px-6 py-3 rounded-xl bg-warm-50 hover:bg-warm-100 border border-warm-200 text-amber-950 font-bold text-sm text-center transition-colors">
-              探索 AI 毛孩配對 ↗
+            <a href="https://www.instagram.com/animalssum/" target="_blank" rel="noopener noreferrer" class="px-6 py-3 rounded-full bg-white border border-brand-green/40 text-brand-ink font-semibold text-sm hover:bg-brand-light transition-colors">
+              追蹤 Instagram @animalssum
             </a>
           </div>
         </div>
-      </div>
-    </section>
 
-    <!-- 2. 品牌綠色塊分區：About Us -->
-    <section id="about" class="bg-brand text-white py-12 sm:py-16">
-      <div class="max-w-xl md:max-w-4xl mx-auto px-4 sm:px-6">
-        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
-          <div class="md:col-span-4">
-            <div class="inline-flex items-center gap-2 text-warm-100 text-xs font-bold tracking-widest uppercase mb-2">
-              <span class="w-2.5 h-2.5 rounded-full bg-warm-dot"></span>
-              <span>About Us</span>
+        <!-- Right Editorial Card -->
+        <div class="w-full max-w-xs sm:max-w-sm shrink-0">
+          <div class="relative bg-white p-6 rounded-3xl border-2 border-brand-yellow/60 shadow-lg">
+            <div class="aspect-square rounded-2xl bg-brand-green flex items-center justify-center p-6 mb-5">
+              <img src="logo.png" alt="動物之心 Animals Sum 標誌" class="w-full h-full object-contain rounded-xl" />
             </div>
-            <h2 class="section-title font-serif font-black text-white mb-3">
-              毛孩也是城市持分者
-            </h2>
-            <div class="w-12 h-1 bg-warm-dot rounded-full"></div>
-          </div>
-
-          <div class="md:col-span-8 space-y-5 editorial-copy text-white/95">
-            <p>
-              全港有大量住戶與家庭與貓狗同行，毛孩絕對是本港的持分者，但牠們在不少公共空間與交通工具仍面對限制，亦不時令人關注牠們的安全與處境。
-            </p>
-            <p>
-              動物之心相信，許多隔閡源於未了解。毛孩有智商、有靈性，亦會用牠們的方式表達情緒與陪伴；只要大家多一分認識、少一分恐懼，人與動物就可以更有愛地共同生活喺呢座城市。
-            </p>
-
-            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
-              <div class="rounded-2xl bg-warm-50 text-slate-900 p-4 border border-warm-200">
-                <div class="font-serif font-black text-lg text-brand-deep mb-1">認識與共融</div>
-                <p class="text-xs text-slate-600 leading-relaxed">透過了解消除誤解，讓公眾自然親近與尊重毛孩。</p>
-              </div>
-              <div class="rounded-2xl bg-warm-50 text-slate-900 p-4 border border-warm-200">
-                <div class="font-serif font-black text-lg text-brand-deep mb-1">出遊與出行</div>
-                <p class="text-xs text-slate-600 leading-relaxed">推動更友善的寵物出行環境，讓同行不再處處受限。</p>
-              </div>
-              <div class="rounded-2xl bg-warm-50 text-slate-900 p-4 border border-warm-200">
-                <div class="font-serif font-black text-lg text-brand-deep mb-1">責任與教育</div>
-                <p class="text-xs text-slate-600 leading-relaxed">鼓勵寵主引導與教育毛孩，展現毛孩的真善美。</p>
-              </div>
+            <div class="flex items-center justify-between text-xs text-brand-ink/70 border-t border-brand-yellow/40 pt-4">
+              <span class="font-semibold text-brand-green">#animalssum</span>
+              <span>暖心動物媒體 &amp; 寵物活動機構</span>
             </div>
           </div>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- 3. 暖黃色分區：Our Mission -->
-    <section id="mission" class="bg-warm-50 py-12 sm:py-16 border-b border-warm-200/80">
-      <div class="max-w-xl md:max-w-4xl mx-auto px-4 sm:px-6">
-        <div class="flex items-center gap-2 text-amber-800 text-xs font-bold tracking-widest uppercase mb-2">
-          <span class="w-2.5 h-2.5 rounded-full bg-brand"></span>
-          <span>Our Mission · 動物友善城市</span>
+  <!-- About & Mission Section -->
+  <section id="about" class="py-14 sm:py-20 bg-white border-y border-brand-yellow/40">
+    <div class="max-w-5xl mx-auto px-5">
+      <div class="max-w-2xl mb-12">
+        <div class="flex items-center gap-2 text-xs font-bold tracking-widest text-brand-green uppercase mb-2">
+          <span class="w-2.5 h-2.5 rounded-full bg-brand-yellow"></span>
+          About &amp; Mission
         </div>
-        <h2 class="section-title font-serif font-black text-slate-900 mb-8">
-          將快樂帶給城市每一個持分者，包括人與動物
+        <h2 id="mission" class="font-serif text-2xl sm:text-3xl font-bold text-brand-ink">
+          以溫度與行動，建立更友善的社區連結
         </h2>
+      </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5">
-          <div class="bg-white rounded-2xl p-6 border-t-4 border-brand shadow-sm">
-            <div class="flex items-center justify-between mb-3">
-              <span class="font-display font-extrabold text-sm text-brand-dark">01 · 活動與工作坊</span>
-              <span class="w-3 h-3 rounded-full bg-warm-dot"></span>
-            </div>
-            <h3 class="font-serif font-bold text-lg text-slate-900 mb-2">狗狗比賽與身心靈工作坊</h3>
-            <p class="text-sm text-slate-600 leading-relaxed">
-              舉辦寵物遊戲及人寵身心靈工作坊，豐富飼主與毛孩日常，同時讓公眾有機會接觸與了解毛孩。
-            </p>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="p-7 rounded-2xl bg-brand-cream border border-brand-yellow/50">
+          <div class="w-10 h-10 rounded-xl bg-brand-green/15 text-brand-green flex items-center justify-center font-serif font-bold text-lg mb-4">
+            01
           </div>
+          <h3 class="font-serif font-bold text-lg mb-2">人寵共融文化</h3>
+          <p class="text-sm text-brand-ink/75 leading-relaxed">
+            倡導尊重與理解，讓毛孩與飼主在城市生活中獲得更自在、包容的共處空間。
+          </p>
+        </div>
 
-          <div class="bg-white rounded-2xl p-6 border-t-4 border-warm-accent shadow-sm">
-            <div class="flex items-center justify-between mb-3">
-              <span class="font-display font-extrabold text-sm text-amber-700">02 · 寵物出遊出行</span>
-              <span class="w-3 h-3 rounded-full bg-brand"></span>
-            </div>
-            <h3 class="font-serif font-bold text-lg text-slate-900 mb-2">推動人寵同遊與交通共融</h3>
-            <p class="text-sm text-slate-600 leading-relaxed">
-              提倡香港成為動物友善／共享城市，著意推動貓狗與主人同坐機艙及乘搭更多交通工具。
-            </p>
+        <div class="p-7 rounded-2xl bg-brand-cream border border-brand-yellow/50">
+          <div class="w-10 h-10 rounded-xl bg-brand-yellow/35 text-brand-ink flex items-center justify-center font-serif font-bold text-lg mb-4">
+            02
           </div>
+          <h3 class="font-serif font-bold text-lg mb-2">人寵出行體驗</h3>
+          <p class="text-sm text-brand-ink/75 leading-relaxed">
+            策劃多元化的戶外及室內人寵活動，發掘更多適合與毛孩同行的好去處與生活靈感。
+          </p>
+        </div>
 
-          <div class="bg-white rounded-2xl p-6 border-t-4 border-brand shadow-sm">
-            <div class="flex items-center justify-between mb-3">
-              <span class="font-display font-extrabold text-sm text-brand-dark">03 · 寵主與毛孩同行</span>
-              <span class="w-3 h-3 rounded-full bg-warm-dot"></span>
-            </div>
-            <h3 class="font-serif font-bold text-lg text-slate-900 mb-2">鼓勵約束與教育毛孩</h3>
-            <p class="text-sm text-slate-600 leading-relaxed">
-              鼓勵寵主用心引導及教育毛孩，讓更多人看見毛孩的溫柔、靈性與美好。
-            </p>
+        <div class="p-7 rounded-2xl bg-brand-cream border border-brand-yellow/50">
+          <div class="w-10 h-10 rounded-xl bg-brand-green/15 text-brand-green flex items-center justify-center font-serif font-bold text-lg mb-4">
+            03
           </div>
+          <h3 class="font-serif font-bold text-lg mb-2">暖心動物媒體</h3>
+          <p class="text-sm text-brand-ink/75 leading-relaxed">
+            透過影像與文字記錄動人故事、實用飼養知識及領養資訊，傳遞正向愛護動物力量。
+          </p>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- 4. 白色＋品牌綠聯絡區：加入 Email Icon 同 Instagram Logo -->
-    <section id="contact" class="bg-white py-12 sm:py-16">
-      <div class="max-w-xl md:max-w-4xl mx-auto px-4 sm:px-6">
-        <div class="rounded-3xl bg-brand-soft border border-brand/25 p-6 sm:p-10">
-          <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
-            <div class="max-w-xl">
-              <div class="inline-flex items-center gap-2 text-brand-dark text-xs font-bold tracking-widest uppercase mb-2">
-                <span class="w-2.5 h-2.5 rounded-full bg-warm-dot"></span>
-                <span>Contact Us</span>
-              </div>
-              <h2 class="section-title font-serif font-black text-slate-900 mb-2">
-                加入我們，一起感受有趣溫暖的一面
-              </h2>
-              <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
-                無論係活動合作、品牌聯乘或想認識更多動物之心嘅動向，歡迎隨時透過以下渠道聯絡我哋。
-              </p>
-            </div>
-
-            <div class="flex flex-col sm:flex-row md:flex-col gap-3 shrink-0 md:w-72">
-              <!-- Email 按鈕連信封 SVG Icon -->
-              <a href="mailto:contact@animalssum.com" class="flex items-center justify-center gap-2.5 px-5 py-3.5 rounded-xl bg-brand hover:bg-brand-dark text-white font-bold text-sm transition-colors shadow-sm">
-                <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <rect x="2" y="4" width="20" height="16" rx="3"></rect>
-                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
-                </svg>
-                <span class="truncate">contact@animalssum.com</span>
-              </a>
-
-              <!-- Instagram 按鈕連官方 IG SVG Logo -->
-              <a href="https://www.instagram.com/animalssum/" target="_blank" rel="noopener" class="flex items-center justify-center gap-2.5 px-5 py-3.5 rounded-xl bg-warm-100 hover:bg-warm-200 text-amber-950 font-bold text-sm transition-colors">
-                <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
-                </svg>
-                <span>@animalssum</span>
-                <span class="text-xs opacity-75">↗</span>
-              </a>
-            </div>
+  <!-- Community / Instagram Section (Behold.so Auto-Sync Widget) -->
+  <section id="community" class="py-14 sm:py-20">
+    <div class="max-w-5xl mx-auto px-5">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+        <div>
+          <div class="flex items-center gap-2 text-xs font-bold tracking-widest text-brand-green uppercase mb-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-brand-yellow"></span>
+            Instagram Highlights · @animalssum
           </div>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-brand-ink">
+            人寵共融日常與最新動態
+          </h2>
+        </div>
+
+        <a href="https://www.instagram.com/animalssum/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-semibold text-brand-green hover:text-brand-dark transition-colors">
+          前往 Instagram 看更多
+          <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+
+      <!-- Behold.so Widget Container -->
+      <div class="rounded-3xl bg-white p-4 sm:p-6 border border-brand-yellow/60 shadow-sm">
+        <behold-widget feed-id="hgMM6j0uI66Rfi0Dlzg9"></behold-widget>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-14 sm:py-20">
+    <div class="max-w-5xl mx-auto px-5">
+      <div class="rounded-3xl bg-brand-light border-2 border-brand-green/30 p-8 sm:p-12 flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
+        <div class="max-w-xl">
+          <div class="inline-flex items-center gap-2 text-xs font-bold tracking-widest text-brand-green uppercase mb-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-brand-yellow"></span>
+            Contact Us
+          </div>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-brand-ink mb-3">
+            歡迎活動策劃、品牌及媒體合作查詢
+          </h2>
+          <p class="text-sm sm:text-base text-brand-ink/75 leading-relaxed">
+            無論是寵物友善活動籌辦、品牌聯乘推廣，或暖心故事投稿，歡迎透過電郵與我們團隊聯絡。
+          </p>
+        </div>
+
+        <div class="w-full md:w-auto flex flex-col sm:flex-row md:flex-col gap-3 shrink-0">
+          <a href="mailto:contact@animalssum.com" class="px-6 py-3.5 rounded-2xl bg-brand-green text-white font-semibold text-sm text-center hover:bg-brand-dark transition-colors shadow-sm">
+            contact@animalssum.com
+          </a>
+          <a href="https://www.instagram.com/animalssum/" target="_blank" rel="noopener noreferrer" class="px-6 py-3 rounded-2xl bg-white border border-brand-yellow text-brand-ink font-semibold text-sm text-center hover:bg-brand-yellow/15 transition-colors">
+            Instagram DM：@animalssum
+          </a>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-  </main>
-
-  <footer class="bg-brand-deep text-white/90 py-8 text-center text-xs">
-    <div class="max-w-xl md:max-w-4xl mx-auto px-4 sm:px-6 space-y-1">
-      <p class="font-serif font-bold text-sm text-white">動物之心 Animals Sum</p>
-      <p class="text-warm-100">燃亮愛動物之心 · 推動香港成為動物共享城市</p>
-      <p class="text-white/65 pt-1">© 2026 Animals Sum. All rights reserved.</p>
+  <!-- Footer -->
+  <footer class="border-t border-brand-yellow/50 bg-white py-8">
+    <div class="max-w-5xl mx-auto px-5 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-brand-ink/65">
+      <div class="flex items-center gap-2.5">
+        <img src="logo.png" alt="Animals Sum" class="w-6 h-6 rounded object-cover" />
+        <span>© <span id="year"></span> 動物之心 Animals Sum. All rights reserved.</span>
+      </div>
+      <div class="flex items-center gap-5">
+        <a href="mailto:contact@animalssum.com" class="hover:text-brand-green transition-colors">contact@animalssum.com</a>
+        <a href="https://www.instagram.com/animalssum/" target="_blank" rel="noopener noreferrer" class="hover:text-brand-green transition-colors">Instagram</a>
+      </div>
     </div>
   </footer>
 
+  <!-- Behold.so Script & Dynamic Year -->
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    (() => {
+      if (window.__bhldScript) return;
+      window.__bhldScript = true;
+      const d = document, s = d.createElement("script");
+      s.type = "module";
+      s.src = "https://w.behold.so/widget.js";
+      setTimeout(() => { d.head.append(s); }, 0);
+    })();
+  </script>
 </body>
 </html>
